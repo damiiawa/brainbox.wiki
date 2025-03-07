@@ -1,4 +1,4 @@
-La librería facilita el uso de sensores por medio de funciones junto a variables locales. Todas las funciones de desplazamiento van en el `void loop` A continuación, se presenta el uso para el correcto desplazamiento del robot.
+La librería facilita el uso de sensores por medio de funciones junto a variables locales. Todas las funciones de sensores van en el `void loop` A continuación, se presenta el uso para el correcto desplazamiento del robot.
 
 > [!CAUTION]
 > Lamentablemente, el robot fue construido combinando los PIN con sensores de luz y algunos botones programables, lo que puede causar algunas dificultades en algunos proyectos.
