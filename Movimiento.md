@@ -1,6 +1,6 @@
 La librería facilita el uso del desplazamiento por medio de funciones junto a variables locales. Todas las funciones de desplazamiento van en el `void loop` A continuación, se presenta el uso para el correcto desplazamiento del robot.
 
-Entandamos como **vel = Velocidad**, **velIzq = Velocidad motor Izquierdo**, **velDer = Velocidad motor Derecho**. Reemplace según corresponda.
+Entendamos como **vel = Velocidad**, **velIzq = Velocidad motor Izquierdo**, **velDer = Velocidad motor Derecho**. Reemplace según corresponda.
 
 > [!WARNING]
 > La velocidad de los motores depende exclusivamente del estado de estos. Se recomienda empezar las velocidades desde `40` como mínimo y `100` como máximo.
