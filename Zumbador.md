@@ -24,7 +24,7 @@ Puedo interpretar la misma nota, pero en agudo:
 
 ## Variables de notas
 
-```
+```c++
  // Graves
  DO_GRAVE
  RE_GRAVE
