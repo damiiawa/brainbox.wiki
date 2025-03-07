@@ -42,7 +42,7 @@ Cable MicroUSB
 ```
 Cabe destacar que los requisitos estipulados son para la versión actual de la librería y su correcto uso. Más adelante se agregarán funciones para el uso del módulo de Inteligencia Artificial y el módulo de botánica que, sin embargo, funcionarán como extensiones y no necesariamente requieren estar presentes en el robot.
 
-Para el correcto uso de esta librería, se requieren librerías adicionales, también llamadas complementos. Puedes obtenerlas directamente haciendo [clic aquí](https://drive.google.com/drive/folders/1QOnkuVHgM2dSqqA4jCEEKPT2CPpyml5S?usp=sharing).
+Para el correcto uso de esta librería, se requieren librerías adicionales, también llamadas dependencias. Puedes obtenerlas directamente haciendo [clic aquí](https://drive.google.com/drive/folders/1QOnkuVHgM2dSqqA4jCEEKPT2CPpyml5S?usp=sharing).
 ```
 ESP32MotorControl
 Adafruit_NeoPixel
@@ -56,7 +56,7 @@ En el `Arduino IDE`, es recomendable que utilicemos la placa `ESP32 Dev Module` 
 > Es muy recomendable realizar un respaldo del Firmware de **CADA ROBOT INDEPENDIENTEMENTE**, ya que estos contienen información de conexión WiFi al sistema de bloques anteriormente mencionado, por lo que será necesario si deseas volver en algún punto a dicho sistema. Si no haces el determinado respaldo no podrás volver a poseer el Firmware original. Si no sabes como crear el Firmware revisa el [punto 5](https://github.com/damiiawa/brainbox/wiki/_new#creaci%C3%B3n-del-firmware-de-respaldo).
 
 > [!WARNING]
-> Algunas características podrían no funcionar correctamente, o directamente no funcionar, si los complementos no están instalados. Para más información vuelva al [punto 3](https://github.com/damiiawa/brainbox/wiki/_new#qu%C3%A9-se-necesita-para-el-uso).
+> Algunas características podrían no funcionar correctamente, o directamente no funcionar, si las dependencias no están instalados. Para más información vuelva al [punto 3](https://github.com/damiiawa/brainbox/wiki/_new#qu%C3%A9-se-necesita-para-el-uso).
 
 > [!WARNING]
 > Esta librería únicamente funcionará y estará adaptada para el robot BrainBox con los requisitos estipulados. Otras versiones podrían no funcionar. No compatible con STEMBot o HackerHand.
