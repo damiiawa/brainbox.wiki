@@ -29,7 +29,7 @@ En este repositorio se encuentra una Librería Arduino diseñada para funcionar 
 ## ¿Cuál es el problema original?
 Seguel Robotics, empresa fabricante de Brainbox, entrega los robots, a los establecimientos y/o particulares, pensados para ser utilizados base a un sistema educativo estándar basado en bloques (arrastrar y soltar). Sin embargo, considero que es un sistema muy básico y limitado en ciertos aspectos de desarrollo y de visualización. Mi propuesta es que se pueda introducir a las personas de una manera más directa a la programación, además de sacar provecho a las características que ofrece el robot Brainbox, siguiendo completamente con el enfoque educativo que se busca efectuar.
 
-![Sistema de bloques, Seguel Robotics.](https://cdn.discordapp.com/attachments/1346231374188642399/1346985831096778814/image.png?ex=67ca2dcf&is=67c8dc4f&hm=82d6a354f00372431b598054a67bda350c54897299a79246cf5a74b28eca09da&)
+![Sistema de bloques, Seguel Robotics.](https://media.discordapp.net/attachments/1346231374188642399/1346985831096778814/image.png?ex=67ddf44f&is=67dca2cf&hm=d07f14dc93ae3e1f81598bc61840b7e58381236e560745e15cd6229c612f365b&=&format=webp&quality=lossless&width=1120&height=930)
 
 ## ¿Qué se necesita para el uso?
 En términos de Software en nuestro dispositivo, únicamente necesitaremos el entorno de desarrollo `Arduino IDE` en su versión `1.82` en adelante.
